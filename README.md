@@ -1,5 +1,5 @@
 # Microbial Ecology of Antarctic Desert Soils 
-# (Johnson Biosignatures Lab)
+# Johnson Biosignatures Lab
 
 ## Workflows 
 **1)Assembly and Binning** \
